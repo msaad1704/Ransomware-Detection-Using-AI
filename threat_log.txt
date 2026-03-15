@@ -1,0 +1,8 @@
+Ransomware detected at 2026-03-14 02:39:13.561359
+Ransomware detected at 2026-03-14 02:40:55.076098
+Ransomware detected at 2026-03-14 02:51:17.750190
+Ransomware detected at 2026-03-14 02:54:09.813376
+Ransomware detected at 2026-03-14 02:58:25.156095
+Ransomware detected at 2026-03-15 00:29:50.330502
+Ransomware detected at 2026-03-15 00:49:50.422029
+ransomware detected at 2026-03-15 01:04:26.665075
